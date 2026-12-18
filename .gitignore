@@ -6,3 +6,6 @@ npm-debug.log*
 .DS_Store
 coverage/
 dist/
+
+# Claude CLI task files
+arvad_task_files/
